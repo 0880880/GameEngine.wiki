@@ -1,12 +1,3 @@
-# Debug Class
-
-The `Debug` class provides utility methods for logging messages and drawing debug shapes on screen.
-
-## Properties
-
-- `console`: An array of strings to store logged messages.
-- `debugScale`: A float value representing the scaling factor for debug shapes.
-
 ## Methods
 
 ### `init()`
